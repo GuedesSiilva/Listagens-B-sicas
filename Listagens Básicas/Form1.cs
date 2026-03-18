@@ -1,0 +1,50 @@
+﻿using Listagens_Básicas.Components;
+using Listagens_Básicas.Model;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Listagens_Básicas
+{
+    public partial class Form1 : Form
+    {
+        DesktopPREntities ctx = new DesktopPREntities();
+        public Form1()
+        {
+            InitializeComponent();
+            dt.Columns.Add("Nome");
+            dt.Columns.Add("Cpf");
+            dt.Columns.Add("Gênero");
+            dt.Columns.Add("Telefone");
+            dt.Columns.Add("Idade");
+        }
+        DataTable dt = new DataTable();
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            var lista = ctx.Pessoa.ToList();
+
+            foreach (var pessoa in lista)
+            {
+                dt.Rows.Add(pessoa.Nome, pessoa.CPF, pessoa.Sexo, pessoa.Telefone, Math.Truncate(DateTime.Now.Subtract(pessoa.DataNascimento.Value).TotalDays / 365));
+                PessoaControl p = new PessoaControl(pessoa);
+                flowLayoutPanel1.Controls.Add(p);
+            }
+
+            dataGridView1.DataSource = dt;
+
+            dataGridView1.AllowUserToAddRows = false;
+            dataGridView1.ReadOnly = true;
+            
+            flowLayoutPanel1.AutoScroll = true;
+
+
+        }
+    }
+}
+

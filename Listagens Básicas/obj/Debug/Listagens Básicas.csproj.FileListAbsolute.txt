@@ -1,0 +1,16 @@
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\obj\Debug\Listagens Básicas.csproj.AssemblyReference.cache
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\obj\Debug\Listagens_Básicas.Form1.resources
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\obj\Debug\Listagens_Básicas.Properties.Resources.resources
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\obj\Debug\Listagens Básicas.csproj.GenerateResource.cache
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\obj\Debug\Listagens Básicas.csproj.CoreCompileInputs.cache
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\bin\Debug\Listagens Básicas.exe.config
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\bin\Debug\Listagens Básicas.exe
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\bin\Debug\Listagens Básicas.pdb
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\bin\Debug\EntityFramework.dll
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\bin\Debug\EntityFramework.xml
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\obj\Debug\Listagen.3377EA0F.Up2Date
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\obj\Debug\Listagens Básicas.exe
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\obj\Debug\Listagens Básicas.pdb
+C:\Users\Davi Guedes\Documents\Competidor\Listagens Básicas\Listagens Básicas\obj\Debug\Listagens_Básicas.Components.PessoaControl.resources
